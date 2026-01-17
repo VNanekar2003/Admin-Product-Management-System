@@ -1,0 +1,20 @@
+[{
+  "_id": {
+    "$oid": "696a09abd018adc6b24ea6cd"
+  },
+  "pid": 101,
+  "pname": "Laptop",
+  "price": 95123,
+  "brand": "Samsung",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "696a09e7d018adc6b24ea6cf"
+  },
+  "pid": 101,
+  "pname": "Laptop",
+  "price": 95123,
+  "brand": "Samsung",
+  "__v": 0
+}]
