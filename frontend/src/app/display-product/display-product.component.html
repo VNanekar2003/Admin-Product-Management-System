@@ -1,0 +1,19 @@
+<h3>Display Products</h3>
+
+<div class="table-box">
+  <table>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Brand</th>
+    </tr>
+
+    <tr *ngFor="let p of products">
+      <td>{{ p.pid }}</td>
+      <td>{{ p.pname }}</td>
+      <td>{{ p.price }}</td>
+      <td>{{ p.brand }}</td>
+    </tr>
+  </table>
+</div>
